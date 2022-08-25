@@ -1,0 +1,1 @@
+Use .Net Framework runtime 4.7.2, ensure you use visual studio 2019, and have the C# WPF development environment installed.
