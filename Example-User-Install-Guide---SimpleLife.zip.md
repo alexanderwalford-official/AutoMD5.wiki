@@ -19,4 +19,4 @@
  - Using this method is more secure than mod pack launchers as it uses Microsoft's launcher.
  - The source code for AutoMD5 is completely open source and developed by me!
  - AutoMD5 automatically downloads the target file every time it checks for changes, then calculates its MD5 value, and then compares it to the currently stored value. If the values mismatch then the file is copied from a temporary directory to a permanent one.
-- AutoMD5 goes unresponsive when it downloads files, so just sit back and wait for it to finish and don't force close it!
+ - AutoMD5 goes unresponsive when it downloads files, so just sit back and wait for it to finish and don't force close it!
