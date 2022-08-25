@@ -3,14 +3,13 @@
 1. Install the app from: https://renovatesoftware.com/media/desktop-releases/AutoMD5/publish.htm
 2. Download the .bat file from: https://renovatesoftware.com/media/other/modpacks/SimpleLife/modpack_instructor.bat and put it somewhere safe
 3. Launch AutoMD5 from the Windows Start Menu.
-4. Click "New File"
+4. Click the "New File" button in the bottom right.
 5. Paste this link into the top box: https://renovatesoftware.com/media/other/modpacks/SimpleLife/simplelife_modpack.zip
 6. Select the .bat file you just downloaded for the "instructor" file field. Do not move the batch file afterward or you'll have to re-do this!
 7. Ensure all checkboxes are checked (auto_download and auto_execute).
 8. Click the "Check Compatibility" button, followed by the "Add File" button once the window starts responding
 9. The add file window should close and the list should update in the main window. You should also get the windows command line window open, simply read it and enter the relevant options.
-10. Open the Minecraft launcher and make sure "forge 1.18.2" is selected. Also, take this time to set the memory allocation.
-11. Hit play!
+10. Open the Minecraft launcher and make sure "forge 1.18.2" is selected. Also, take this time to set the memory allocation. Hit play!
 
 
 ## Things to note:
