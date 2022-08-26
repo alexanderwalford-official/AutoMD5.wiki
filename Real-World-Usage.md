@@ -1,0 +1,1 @@
+You can download and install a fully deployed version of this application by downloading it here: https://renovatesoftware.com/media/desktop-releases/AutoMD5/publish.htm 
