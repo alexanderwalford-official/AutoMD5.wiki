@@ -16,6 +16,7 @@
  - The .Net Framework runtime 4.7.2 is required for the installation of AutoMD5. Get it here if you don't have it: https://dotnet.microsoft.com/en-us/download/dotnet-framework/net472
  - To update the mod pack, you'll need to open AutoMD5 and click on the relevant file. It will inform you if it has updated the file or not.
  - The mod pack will update at most weekly, however, it may update more frequently if a major bug is reported.
+ - The official server IP is renovatesoftware.com
  - Using this method is more secure than mod pack launchers as it uses Microsoft's launcher.
  - The source code for AutoMD5 is completely open source and developed by me!
  - AutoMD5 automatically downloads the target file every time it checks for changes, then calculates its MD5 value, and then compares it to the currently stored value. If the values mismatch then the file is copied from a temporary directory to a permanent one.
